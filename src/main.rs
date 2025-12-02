@@ -13,19 +13,6 @@ use advent::day9;
 use advent::day10;
 use advent::day11;
 use advent::day12;
-use advent::day13;
-use advent::day14;
-use advent::day15;
-use advent::day16;
-use advent::day17;
-use advent::day18;
-use advent::day19;
-use advent::day20;
-use advent::day21;
-use advent::day22;
-use advent::day23;
-use advent::day24;
-use advent::day25;
 
 fn main() {
     day1::Solution::init().solve();
