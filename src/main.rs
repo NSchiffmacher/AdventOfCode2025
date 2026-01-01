@@ -15,5 +15,5 @@ use advent::day11;
 use advent::day12;
 
 fn main() {
-    day7::Solution::init().solve();
+    day8::Solution::init().solve();
 }
